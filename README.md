@@ -5,7 +5,7 @@ it stays 16:9.
 
 ## Install
 
-- [**Download the plugin**](https://github.com/jorgesketch/stack-ratio-lock/releases/latest/download/stack-ratio-lock.sketchplugin.zip),
+- [**Download the plugin**](https://github.com/dfmedrano/stack-ratio-lock/releases/latest/download/stack-ratio-lock.sketchplugin.zip),
   then double-click `Stack Ratio Lock.sketchplugin` to install it.
 
 Requires **Sketch 2026.1 or newer**.
